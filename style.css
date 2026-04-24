@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#05112f,#082158);color:#fff}
+.hidden{display:none!important}.erro{margin:10px;padding:12px;border-radius:14px;background:#8b1730}
+.login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.card,.panel{background:rgba(12,35,88,.92);border:1px solid rgba(126,170,255,.22);border-radius:22px;padding:16px}
+.card{width:min(440px,100%);display:grid;gap:12px}.logo{max-width:100%;max-height:220px;object-fit:contain;margin:0 auto 8px auto}
+input,select,textarea,button{font-family:inherit}input,select,textarea{width:100%;min-height:50px;border-radius:15px;border:1px solid rgba(126,170,255,.22);background:rgba(9,27,70,.94);color:#fff;padding:0 14px;font-size:16px}
+textarea{min-height:110px;padding:12px 14px;resize:vertical}button{border:none;border-radius:15px;min-height:48px;background:linear-gradient(90deg,#315fae,#6d92ec);color:#fff;padding:0 14px;cursor:pointer}
+.small{min-height:40px;background:rgba(255,255,255,.08);border:1px solid rgba(126,170,255,.22)}.header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid rgba(126,170,255,.22);background:rgba(7,21,55,.92);position:sticky;top:0}.title{font-size:20px;font-weight:700}.subtitle{font-size:13px;color:rgba(255,255,255,.72)}
+.nav{display:flex;gap:10px;padding:12px 16px;overflow:auto}.navbtn{background:rgba(255,255,255,.08);border:1px solid rgba(126,170,255,.22);white-space:nowrap}.navbtn.active{background:#3c6fe0}
+.wrap{padding:16px}.panel{margin-bottom:16px}.row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}.row>*{flex:1;min-width:180px}
+.chips{display:flex;gap:8px;overflow:auto;padding-bottom:8px}.chip{white-space:nowrap;min-height:40px;border-radius:999px;background:#20478f;border:1px solid rgba(126,170,255,.22);color:#fff;padding:0 14px}.chip.active{background:#3c6fe0}
+.item{background:linear-gradient(180deg,#11306f,#183c84);border:1px solid rgba(126,170,255,.22);border-radius:18px;padding:14px;margin-bottom:10px}.code{font-size:18px;font-weight:700;margin-bottom:6px}.desc{font-size:21px;margin-bottom:8px}.meta{font-size:14px;color:rgba(255,255,255,.72);line-height:1.4}.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-right:6px}.ok{background:rgba(31,143,90,.18);color:#bdf7d6}.neutro{background:rgba(255,255,255,.12)}.aviso{background:rgba(208,138,29,.2);color:#ffd899}

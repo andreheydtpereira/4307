@@ -1,0 +1,1 @@
+(function(){"use strict";if(!window.APP.registerModule("boot"))return;document.addEventListener("DOMContentLoaded",function(){if(typeof window.safeExecute!=="function"){console.error("safeExecute não carregado");return}window.safeExecute(function(){if(typeof window.APP.start==="function"){window.APP.start()}else{throw new Error("APP.start não definido")}},"boot.startApp")})})();

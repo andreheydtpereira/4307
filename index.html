@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prometeon Industrial V43.5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="erro-app" class="erro hidden"></div>
+
+  <section id="loginScreen" class="login">
+    <div class="card">
+      <img src="logo_prometeon_exata.png" class="logo" alt="Prometeon" onerror="this.style.display='none'">
+      <input id="usuario" placeholder="Usuário numérico">
+      <input id="senha" type="password" placeholder="Senha numérica">
+      <button id="btnEntrar" type="button">Entrar</button>
+    </div>
+  </section>
+
+  <section id="appScreen" class="hidden">
+    <header class="header">
+      <div>
+        <div class="title">Manutenção Prometeon</div>
+        <div class="subtitle">V43.5 — arquitetura blindada definitiva</div>
+      </div>
+      <button id="btnSair" type="button" class="small">Sair</button>
+    </header>
+
+    <nav class="nav">
+      <button data-view="inicio" class="navbtn active">Início</button>
+      <button data-view="pendencias" class="navbtn">Pendências</button>
+      <button data-view="materiais" class="navbtn">Materiais</button>
+    </nav>
+
+    <main id="cardCentral" class="wrap"></main>
+  </section>
+
+  <script src="core.js"></script>
+  <script src="materials.js"></script>
+  <script src="ui-materials.js"></script>
+  <script src="app.js"></script>
+  <script src="boot.js"></script>
+</body>
+</html>
